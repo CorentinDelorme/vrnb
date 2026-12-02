@@ -5,393 +5,393 @@
       "trace": "b0d1af48710e8f19f5234fa616fa781a3b0d264743fa15fc28b22c7307666fc8",
       "startSegment": "379fa1fc7d6bf0922cf13b15ae81bba2ae3893f98228a3f2844e1b8fbbbfe009",
       "endSegment": "e159848d7161b0bd255c335779eef6ac01fefc1795323838f338ad49ae1ead25",
-      "fiche": "29963da131d11e602724cd4fc1f4b06d62e518bddd7653a4e42d54745259bdb5",
+      "fiche": "c61ace4bf05bc2cb3931955cc527bf7bdcd2f8cf09974690cf6ce4e0acbb2f1c",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P2": {
       "trace": "17c4ba19a6d9ffb3823d603ee482815fdbdaa89716549c1904751f403f544ad2",
       "startSegment": "b9c41393f913704f204e96093fbe484b03bb9466864eb0a20021e2d261b777ac",
       "endSegment": "65845a424b8388fc71c53ba37404ae8084ea1196b1da1c7696e9200624401773",
-      "fiche": "37c6abe19f161d9a8ef1a2fdc7201dbfb519d603a5fc47dc3ebcddadf5a82fc1",
+      "fiche": "b9d2bd69cb91b4ab17e3e08bc676f35c74bf9225a3dc4268c94fef4f044b84b4",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P3": {
       "trace": "4752749f3bb8769c715877cd2d9db4aaa0eb08246b2929b8fc89a8b25edf48db",
       "startSegment": "2833ad1827da428e251075a7f5806ea21f5e39072ab56a76dd45142a232db0d7",
       "endSegment": "f1ea5d0f797022f0a7d16a934a31196e240f329fe84a8c9597a2d23f94fc7221",
-      "fiche": "33d01d5e63ba0634d794ac17a87043c35cbb54735600696b3e7c0a2b95f96979",
+      "fiche": "5c3776ca39dd0a6eece2bde459ef498f568808babce1dfb5cdfca7edda8c02e0",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P4": {
       "trace": "c051fee0da5d66ef933dff35e576e6e18bde1abfc8727b535d0f8b2e5e94a627",
       "startSegment": "a74d5865e171463ad8c80340f31fa54956c5cf6526f406d0fa4eba89b5f33e0f",
       "endSegment": "37e39c0e203bf11df5b8ccd9ade7dff12c92368be53b8945ec255e3a4e495a17",
-      "fiche": "70fa53f6bb01ce7e1bfba607a0acac42a366f949a8b36f62b95f0fce07ee497a",
+      "fiche": "47787517f8e50005a0f34891c13c913ae6c7283681c8d453226a804672feeff8",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P5": {
       "trace": "00daa35a4fa255f673db1a8a3155c2b63c9482e6cbcbc17b68576e71f4cc1da6",
       "startSegment": "dfdc511e5c2f6f73506185fff1e64e008c30c94a39d600d7f4dd909607c1cfde",
       "endSegment": "17ca464d94980ff35fc277eaef7ea055cde9b52231476ddc13c7996f4f8d575b",
-      "fiche": "bda11345773d25e47ab56abffed20383644ba003741099b176839ceffe110b18",
+      "fiche": "083c5d83bbda1ef0e9022dc1bc86777a892e1284ae6add17738509c5d07abe4c",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P6": {
       "trace": "1321c77c7ed8fe472aec50b10217fe6ea33cfc3f4ff6686d846a3a471c44e0a9",
       "startSegment": "03d2fd0996d5ab04673fc3bc6a59e2ba71ff7772b0fa0d2d62eeaff8cd8c8c37",
       "endSegment": "add4f4a3b1719e77f54248b729df51e1abdd814012628d90fb7b48e10afbb74c",
-      "fiche": "cbd57acd61c5db36091016f52ebdc5343d7153fa7a3215f8d87a1c544fad18a0",
+      "fiche": "ec93c141f87be298c7468f635f0c3edc7e4a604f4e2d2fb558cf0eefea998688",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P7": {
       "trace": "ac95f87e7b164fb908942aa013fb83d86aa895a2fc795fbbf38153cf93a62c4d",
       "startSegment": "c9cf89e0e1365eb5308c7ace3bb4f6b320f7e2bcf0ea239e94534aab18b56b22",
       "endSegment": "0199947d7ea1491be0ff1242e51ad394ac1140a26bee1bd7cb11716979bd195a",
-      "fiche": "f70c246eb31a2ed9d18e592876e56e1e2e4a7c6ed48f75d5ea636e6e1803ec35",
+      "fiche": "3f71ad69bd1307fca89e47ad01092274a0d3eb06105462ac268c3fbaba308712",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P8": {
       "trace": "3f30233f0834fa26cbf6845aff5fa7f358008b668656d123f62346c73f3c6079",
       "startSegment": "e74c82125ba9e71a51199a8ca50d5e52b4f6e5cf45a57a6ffa0b400fc71ee767",
       "endSegment": "635cf8650db8b43f7e7ac185628c0ececa1d575244cfbf6da15fa743636efacd",
-      "fiche": "a263faee1e76c24b23d3b6081a53d4ab8af935248aad6f58732f7adf6869895e",
+      "fiche": "f04c5fa8a8a8bde201b4e4557ea494a525e89de23f438bdbb903f14f44499b80",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P9": {
       "trace": "12873027680e33894cd69f1bb71986094736fbd336181e9c0f0b95c62e28725e",
       "startSegment": "55ee0fb503f636d85e1d784feeed430bdc298aa7ad4d99c843f4eb0f2db7e337",
       "endSegment": "3387e58cbf93f9e2b0ca37870de841caba612434c222369e866074bde3db614c",
-      "fiche": "bb835a71882e435acfb690c09e8d90661010ee6307f4ed3cbaedbd3491c80a7d",
+      "fiche": "7564b67ac66d59cbfc9045e61c1388fe5a636d72c73a8ec54f26b9c69d8fed78",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P10": {
       "trace": "152d665294d6f6b215caa8c149930cce6af06c1a8466cd847babf702eb0f2b67",
       "startSegment": "f139d8b92776702af7ddcde60e245624b7d8c7f90fc4893ec85f06ad32dc765a",
       "endSegment": "f65bd37794abb5aed674244b85323bf88adb44861147ed0dad1f6cbb133cc416",
-      "fiche": "a18a78e8efde5a234daa2e50a847af54880c0ae4a8801b8815176e9d84ab407e",
+      "fiche": "4442ec1b5d7fe2a334d8c9f5e07efa8e4f2aeef01e2d2c0bca4228a08179a028",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P11": {
       "trace": "030650af4625156f3fae41cc7616c56f0f134e22cd704eb39f2f757af382c9e3",
       "startSegment": "b4679850275b99b62c752b58b941b484e34ecb92a1511c8cf96963856616157a",
       "endSegment": "b8f762d9d73699ceed5ea2758fd9fd9a2c0fca51b9f5d0837c7fb6ddff3235e8",
-      "fiche": "b69113617e234e3dba7f5eba39747fd4777d906bdbc4a879e47d45ed7d87b3ba",
+      "fiche": "84dfd6b5a27bacd55b43c69e1e464da6a5d8839aaa2e1193c3dd6e2719765044",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P12": {
       "trace": "b82f396320a12c8f576b99716213417464805defa07949c7c5a0498101051315",
       "startSegment": "61c4f4cda44760a0339fefa7e3a1e6ba2c23ab2a9272584a364ae97438af221e",
       "endSegment": "0ff95d462156d8877c59ca88087f0e21a75c518a1f80b5335dc22e48abc0e226",
-      "fiche": "ac2966049c6538f93bbef116640f0fcca1ae65cd868a2d63f8ce8bff3b2977c7",
+      "fiche": "312136b2c818cbb825875d77f214d0351e1df7f6bf8745a06230cc62e6980774",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P13": {
       "trace": "ec9d69c646b917b6c130456e1657ca71b6b6b4ae00d1480d7be519dba4eef46c",
       "startSegment": "19b1ade17a0ab267d7843267bc9a49ba72996621967617b2681c1eeb97ed2896",
       "endSegment": "7c3beecbc7888e709286467444bc9c2261f961e5353d1fb07850b956d169d093",
-      "fiche": "7441ae8026508e9e69b683e07a35b961641c79a63a2efc8de96cf5cd043809d0",
+      "fiche": "7e75e3b881216a7ce05f9fc0ac9cf54f0770b388b26215e5ba686bdfc80c6365",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V1": {
       "trace": "15fa82373143e33dcb2c6acb258cbbde45ecab1453d01107f5d10416c7a79b20",
       "startSegment": "591d6c0ca09eafa2b1bc1aeb1e1313469c5de11e832f45eacdca0676273524df",
       "endSegment": "899bbc6f07293003a2188d901b2c0d007c0fff5806f32f451a5d55aeddd25927",
-      "fiche": "19f5c863bdc2fc0fc40474efe17774ad5e4ee651f94e8a9d3bf6e368bc4f1db5",
+      "fiche": "4ad6f7579384f7913d7f81c683f0d3ed655d571d26cdc9b1d7de4c6d1c26b02c",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V2": {
       "trace": "c47533768ebd21d60ac502670baae4af5c0d156c8a47a91394aabeb38c397fc1",
       "startSegment": "4e806209a3e61f73d9546576a9458da8efab4efc2ca8acccd6445e78fe7075ed",
       "endSegment": "6234ff31fe33b10a14970690618224cf39ef2a0838f1c9d3fafbcf6483bfe74e",
-      "fiche": "f7d406160670dbce3d0b2697be5e69ba04e48727eba7600f24c708c1ded924d6",
+      "fiche": "d473e9327be106573428463adfbc3dfbc81376b3072c63dc085b08e3a86f67db",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V3": {
       "trace": "80cdd21366f96f72291c86fe49b3604bd115419b37d07f70e436fe82881e124f",
       "startSegment": "390bd3343f3a52a0f22461be9854381ab4d4a765adb1b34b7dc1a91830bbea88",
       "endSegment": "6b93da080e2273c8a0f318417db3b62f5502a27a1051b156bb649d9a8adae8ae",
-      "fiche": "bf4836034b9a4020c237ff0f6aaf8ef640ba6985470a0abbad331b6dafdbabec",
+      "fiche": "59b7ea28af094b7d0a81a3d012ce9f52c1b29e25884896336ebf8477bd4ccb85",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V4": {
       "trace": "83eb0ef60b385cc918a9c75bae0089dbb9822a0f2f54a0dec91b638a8589d074",
       "startSegment": "b6edea3e8be93a4fd78f7c81059e90b122d77373adc88f6615ac728ec9879d28",
       "endSegment": "3c9ee85b39b010938ea32090464d22a6a0dd54d037a4d5a62ccb55e1fb12b539",
-      "fiche": "e947d565d9412e1f4b86e22adf84635345aebf29e8b0ebc2c997937b61294fe4",
+      "fiche": "bd95ef2ff9f5787e6992b99fa5e324105d0d36991c6dcba74ef163998d7d4f1c",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V5": {
       "trace": "c0d34019d03e2b60daa6f1633a4f1853b10f216b47ff297fedd082d1d9249685",
       "startSegment": "a3733e61e40043059349639fe27c6c1b70c21532ffee1d414433860f35f29078",
       "endSegment": "8c8af03b1d9a4152676f773340f86915224c7358c3525f6b936721cd93e81a54",
-      "fiche": "5e94c277b2ee775f53c1a9e5ff25473f8a83cb9f874335db59c702b4514a0576",
+      "fiche": "c7d3132d689b6d9012eda0a2ae8db2a4e72841635cb1ce915b964f27116dca2b",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V6": {
       "trace": "4f7243802b6a553164a8cb997cff253c0e7de5e105d7f40fc28bcfc0d21cfb79",
       "startSegment": "f3e3ac8630f1ae2ea4cc5571d5d2c79cd256c0c5d6d67e6b7926af7f2ab224dc",
       "endSegment": "81fc6cccd65699799b61c1b1bf33ca97f7b38d7cf7f6eaccf04aefb92682d22e",
-      "fiche": "a33ed0211d745932565112cf9478222a514f6c3e5755d1ccb52d3a4c018d39e8",
+      "fiche": "498a293913419cfd54d3b6203c5c11c0876679f4e0c21ad58d6e16647a99a76e",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V7": {
       "trace": "8b87d7c539af7d2a4c31037564cdbed9ee41d425b10c75a18ae4f52d61d42f96",
       "startSegment": "95047b0919b4b11a5ccae9a0a64d3f3f12a66e777e9c60ee5de6043849088d99",
       "endSegment": "633a2aaed1638e488a57dc030607e2f079250e7b917b32f861c88b128e22e667",
-      "fiche": "3b6e6e16b90d92dba1f7e1e96edd930bd7a39c3a44d62e1b69204e24cadc3159",
+      "fiche": "2c6c75678b5f05961f182aeb0fde07311d8db9d5a0c29d3a56938f4312263f8c",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V8": {
       "trace": "41bac2dafd4f0a00204cf18ad1d44145596e5984a4bd7342033182d0b6c08abd",
       "startSegment": "fcd473ebe94c82c39474907f10014bd69364e8c16244c47c5119129d94559102",
       "endSegment": "aed54ee32d8c8678fed7cb10c3005d3f666a836f9b56ed870aefa6b39a136d7e",
-      "fiche": "cca883d2a52f9b58cbc6e81762a670812e9644d04435afdf4e67db25b75fd5ad",
+      "fiche": "2f898259373f8c5ccc2d84809824c5af4d9221dd733f1bcb3bbee80984bfc2d9",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V9": {
       "trace": "bb8b523aa8678ecda428fdc33f6c00caf70a74177997103cf61ef24d782e5a34",
       "startSegment": "116466beff54a125ba593147a46139b581e561d75c206ebdc4d5f94bf64a9ddb",
       "endSegment": "a6e259e1829d0596171eb0f47e95a35ca22434353e54b856d92ce226c77e9fa8",
-      "fiche": "0513311e0892747c922b41ab607aa9b05de057d20e2fa35c55638a6e1dd17358",
+      "fiche": "3e832c92c9367ad15f5a40d0966f22dcc1103ad469ead83df7d2667f31c1c200",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V10": {
       "trace": "0a186083d1597514814f00176418265f50dc56c3e94960c27fb7ce8a64684eea",
       "startSegment": "3c2b0d53d152603d8fe50bc40917bd35ee94699c8d8f6a2388e6e62b8dd6efb6",
       "endSegment": "9918b904873347079e86e9a9e2243b8a8c4f179dbbf43af34a45efa7a5d696c8",
-      "fiche": "cfbca0798fba6252b6b55cd596271eacf9cb6ed0575651f3e6431d82421662eb",
+      "fiche": "bb9d69e3076eca39e204c10a981dcddd78402e69bfceca236bbaf140997dd3f3",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V11": {
       "trace": "802b40e5b9ff588775da4fd94d402d6b94342c761cb96cec60bd2c0d6d6030b8",
       "startSegment": "899a0b3ab76e05fe4e26d3832e11019b65c3e6d18056f0f95b8b40f55e980375",
       "endSegment": "fc243b8f2038d9c9e847dff1c2a9711548d9dc7018a1e84973a7be5afc792caa",
-      "fiche": "abd6970cef88b220bac4731f2f963dafd698c545a80208b6194de9a343133c28",
+      "fiche": "ef3ba371f2f40f7ed5791e49a97cf9a9c5a399987493ede27c9a4e69b9c4c1b3",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V12": {
       "trace": "4bd21a3bbfbe29a8281ac848839f9b193b4c36c7a2f0213c7bc4a49dc55e0d97",
       "startSegment": "4580a713eb4373cd282dcad4b7eec59617d485feee1add80369a43d4b36e513c",
       "endSegment": "a17713f6c0b902e1fda33c8c50371698a9ec6ed3dcb1237bf420e3c47b08b4a4",
-      "fiche": "f0a230293003c52b562b4026a399b921ee61fe05e4457c5508426cebe73ab08f",
+      "fiche": "f2223c3ed16e435cc60e54d530691550c3ecf017f1f832a6e094a630969988ea",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V13": {
       "trace": "5d1e929523bd5b07e45e46b18626cd0a2599ce9a276da0f23e21cb898321f13f",
       "startSegment": "c195f887537fef53cc1d736b7eea185ecb4d7971f91f23251791e8a2ff778e75",
       "endSegment": "762ebe5b9d661ba0a466198c2257f9fe70c1a30b66afb708694cb23ae94f7a4c",
-      "fiche": "9e28a549833a07aef9141234d647afb848e64062232bf5eb251ca136232630ec",
+      "fiche": "caa176c0804567116d9b916dbc70f717fca0b4510eb21a8271fc23fba17a6b4e",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V14": {
       "trace": "5682e906781382a0946022add549656604ecdba9d8c854810b4536eb844cf2da",
       "startSegment": "d1c375ee05d778406e81926c4fc9ffaed43aea958ba92ca0c4be9001d81492e6",
       "endSegment": "3af1adb71684723040499fbe9478999cde08533fea4dacef032063fd92d2562b",
-      "fiche": "9656c4fbdbae618975bbd09435524d279f771f05487b8ef37635d0752a74d7e7",
+      "fiche": "93deb50a4fe7a3128dfe911112da76923f644d38cdcdf931106b8f2a9e79aa8b",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/V15": {
       "trace": "33b65394cbea3e25325c7ea8be339a09420cc173b1be389ec603b5fdadbe2ea6",
       "startSegment": "10e3b2249df74e57e6937182b4b739f022f027bb841dc3f0be25ea252262d8d1",
       "endSegment": "656aff350cd42cb62704ab59ab3327fb2e49c95c4a476a0fe68b2b955a2ee02e",
-      "fiche": "80e87f62c6b821c2f161b494aeaefdbf41b3e6b3e2a44cba991b63680e32a7ed",
+      "fiche": "7f04ba4207ad81756668e81fc1ca72b70689aa3cf2516c6e184526366bf60ba5",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V200": {
       "trace": "a34f86bbf14d023a4d694de2f7e3eddbffb614f93b3b268606dc88cbab7460d0",
       "startSegment": "0403de773dd1194bce456a4bd58b69d187cd9b63f065866478c737a6cbb48019",
       "endSegment": "0836893eadd5ac3c0eda3e34cbaaf283d962ab6f7a1a5e223531b87cd5bc0a3b",
-      "fiche": "1c48c708a05cf1728f579721463970fb9badfac33e9a902930f1478a61b0aebb",
+      "fiche": "14c572a448e33b4f1d48b12cd932bbf793fe83522c1421c13c388abaafcec763",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V201": {
       "trace": "3a4cfe85191b61e9f5e452e686721d919974b04ba0b1ae39ea926fc1fe325ea3",
       "startSegment": "48e0eb97f64f910343958ed93429f7b16a515f5ca008b630bda141b85949d6e9",
       "endSegment": "7110efe8c7cbca5f15e087f476519a361899c64469ac3649b9222d550f3d6b8c",
-      "fiche": "021ffdc0f7a6006642a52e763dca5691293325fafdf3a33e0de5b6136750748d",
+      "fiche": "9f8069f6668af72d50258a19c58aa949373eec25c39b957ecd1c53af4805784e",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V202": {
       "trace": "e5143635a0ffd0e594e297b6da3f2068b6b1718626a859233d054adb4e0bb0f1",
       "startSegment": "1b07f7cd59291bd1999e6f4e45c0b6c0e357938d19bc0c8a48f516fcc588c365",
       "endSegment": "a663219f0f1780c742ed28653e6a009b973e7363a41022450eabd7db013f80f1",
-      "fiche": "45b283b08c2b6b42a25d70a45051ffedeeed9c6cc5fe24224fa439e0c1acfaef",
+      "fiche": "c71bc0e4c8239415987341327465a2ba23c044ca6d70c25ad7cde1dd3bb0b0a4",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V203": {
       "trace": "7cf5f70b44c4023c988c02e7251ba0750f99f9ab2fd8997395fd82114e846c0e",
       "startSegment": "7bb3b3ec85361a6301c4cbe2f7091b3104e3d82480f27dea330da20b9ffe616f",
       "endSegment": "03bcf5e1228b65f744ea18f9aba02183418ba1d270ff771e3fba4ef184aeafe1",
-      "fiche": "4ac664f14780aa6b519c4db985b23aaaab34908a5725dedfc5f284693c2376d0",
+      "fiche": "191f2178d195de36310e4879a9f12ba7e8abcb2e23a7e8fc29386626ada7e63a",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V204": {
       "trace": "ec4db5cb57b6e1557e0f49f107fe869718e3e17776c7845c86816646bdd3e1ef",
       "startSegment": "9dcd30440622b7711f97d691f75e6aa6eb6552f18002063bb8ca241b6c81e45a",
       "endSegment": "9112ff7de16672add0b8e08f38805cf9c2c6fa0e881e97da77139d0f95500b57",
-      "fiche": "9b7e53c7f4aa03f3ddc9bd3e60e4d200a60fa23292ad059a8882f2782b2d96f6",
+      "fiche": "5aceb9499e241053b2ba910daf650c94ba0db1124d2b3695c29701e4544ea810",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V205": {
       "trace": "32dcee7611ec4fd0e46564701078788d11f516e6529f913d75c722d026e49912",
       "startSegment": "a98cdc0d0cc2745ff43e3fe5f8b7cb01c21b42ca6dae1c4e4722a50a75b06932",
       "endSegment": "8a6daf523267933e5c29370998c69db3e56ac776e8200145f0ea3b5d153bc8b9",
-      "fiche": "e2bc2b53f3749990c85be1be63fd737f564b05ff4539e2af4f783c7d2318a803",
+      "fiche": "196bc71dc2cb50f7cfae406f3f68b08110734e51e43bb85ecf8ac13456bdc89b",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V206": {
       "trace": "936ec1d31ec083be4015d3e5b05dafaef6bf98055a290de3b198aadfe9510b5a",
       "startSegment": "295c2df09e37dfbdc252876b9936606c73ef74c0ff8a429981453a9ac31c0817",
       "endSegment": "6196cd9587aa3e7b134bd942a46551b264338376f67b70a4415a48a857592802",
-      "fiche": "e0763a16defc4287fe7ccc44a2f472df7e678e41f8fb3dfc7cc8b43d1aec30c5",
+      "fiche": "a15bace0379de88dcd1fd35df7d9586e23b355a8390aafbbd593695ac0206e56",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V207": {
       "trace": "3981da814519ed4f827871b183eff7ff0b541359abc9e018709bec3794a5f69e",
       "startSegment": "d9b387725124de8d99df7868c54c61896ad0abfeecdb65ccba6c4e53b11d22a0",
       "endSegment": "5721498adaf1ef0b2d06af45627030dcf5d5b7b6e0b8a304805d9ff23bdf4226",
-      "fiche": "c922314ddc54ba08056c0b2a6db9d9b9bf0d5a2ed53bb03b4420c23ebdf24cca",
+      "fiche": "da17c04b4118ee527d21393b8117d510e77c36364687043643aeb035cabef89a",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V208": {
       "trace": "c7b30eac405126ca3ef5dcfccbeaf85e3ae36bea586d3b1c33a5f16ddc11e29e",
       "startSegment": "281d49496cccc79d54063c1710549ada533385c428253a6a05198d92e62ac1f7",
       "endSegment": "2d16653f9c94fca1a2b66439c569f0dc78c7f7775554e7228af2dac09fa47ab7",
-      "fiche": "86c63926f63c76ef76a38f28d8a84c0acc2c4d92349ac64bca3497d4fa8c9faf",
+      "fiche": "54d00cb1fb86b141e92ddb098c252775505a8d67c85fd98849296daab72cb1d2",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V209": {
       "trace": "ed0d2c09a96dd0d7863fe1a3130b903484540e5f11fb98da8deda67cc62834f3",
       "startSegment": "9d4000c32c2bb0b70e32b33f7af1c3146f1910b8e8c9daaef70e904f406acc6a",
       "endSegment": "dcc3df8021a23e44d2941b394eaacdcf0493d0c4c4a9a18c1d38aee727ec46bc",
-      "fiche": "090f701e46182ad7f02a9f7570f34a1f3f697067267d641799e4327018519a92",
+      "fiche": "ad92672c0171b1360f6ba4d564c0b0ce8e997df58f5ade34ff0c27d0289ba0f4",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V210": {
       "trace": "6d83d7dceea8de514c68d448baf7d2b1efd592249846e1f9bb1f1196538c6416",
       "startSegment": "db07a9a205434ae5ffa3a2860cafc2f5b71436dabf19134a9d47332ed56be0a2",
       "endSegment": "260b4c6034b3e8cda19dfa44fce0fa1c98f54ec598861cdd6e98154fd7ab2cb4",
-      "fiche": "a960b59f9cdc4b69b1553f316dc321d151888ef33834e6d2117f6bd6846537e3",
+      "fiche": "1919e740cf191577df3cca8bc6cbed54391b68a797182954454432e4258628cd",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V211": {
       "trace": "ec60956a9a02bf0d7cd5af015c86a4d6e8cf11d5a151ac713ae8cb4235bd257a",
       "startSegment": "5827f1ad91783e055c90481b0bcd8dafc0e5b566b6ce84423c648a0c76c4ea2c",
       "endSegment": "9b06aa9dc2a90d46263f54f8f5c8658576e8c7b16de8fc063c0e68ac798c16a0",
-      "fiche": "88a120a194821a6332d1ae5df5d22c93fdc1ab84131a54d0ed0964d96834c693",
+      "fiche": "de15da428b7e6141cd40ff6a0bbfb7cc92d943f3af84df13c2703ec8f0e43b40",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-ker-lann/V212": {
       "trace": "c58c67f28932c4daf645f25b096507f61efaa75bce43dd5b3c1efdb89bf2f423",
       "startSegment": "f2600e6aea63c1e6bd5af4703cb1a9bdad53b4186fc6ad7983a32007989a50d2",
       "endSegment": "893ea0474a326afffdc5d1980db1cd1bf1ee144c4692c91a113fc42ffe0f53b0",
-      "fiche": "5bf190aaedc2a05ba58d22810165ca4db5a8120f86f6cc52330423892531074c",
+      "fiche": "12f1ec9082f686e83b7144489229ec066ed1ddae6f7b2443171e7f0579ae162a",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-vau-gaillard/P100": {
       "trace": "fe6b2d332dc6be02b4ac59e9885d168310ddebb6b680f8aca80d6200b75c19e9",
       "startSegment": "7080e1a43b79d142b1fbecd1f84d2f38c551d1909de01240008a270e7ca81cd0",
       "endSegment": "be3e37f8026721923db392415a6aa47ed545066665d0a9a4787ad0bcf2100cfe",
-      "fiche": "a5043fafe0b09c9c673c52c3d66c2d623a8eca732f5148ad57cb9e8897dee659",
+      "fiche": "cb8d1affd3df556f322f73af0ce44f37402988b2226a0100e84203fefa34d865",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-vau-gaillard/P101": {
       "trace": "8bd7cb9f640120c68274d3f5c4fb27bb464b957611d93dd568fe9f5cd7960a7b",
       "startSegment": "effb225b2fd5d3a14899317719d38c1a5c41e89e63caeeea2640b96df45df826",
       "endSegment": "2785d77634a27e78377267dc663092b221ccdb84146db5d6b82a5684826300e9",
-      "fiche": "5fb4455912463a5df21d07201b74a4fff5d019553d7fcd8ad753672e8d2a2138",
+      "fiche": "736a277b9619bcfedd137f314484d1839763af35a97f0330fd43df35f8894af1",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-vau-gaillard/P102": {
       "trace": "45a18f82236ae31aaeca5f682c43ad0c8fdb5aba4798d367b4bc592750b0bc65",
       "startSegment": "e85eba299905aa54ad6d7b6a11c5c6d1ac9f9c61a20eefb412e9515f32102723",
       "endSegment": "40c16344c9db7e6d1c60f9ee6c852fcd1829aaf1b6042d3971ef2009de71198d",
-      "fiche": "7e4b29d95d5370fb10cf69bcf14477bd42703253fe950f123be750d3a70557b0",
+      "fiche": "b599c6e96e07b453bf0c7fcbbefee1532f38bb96042e8ac5bd0bb155551a2782",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-vau-gaillard/P103": {
       "trace": "9208bb7b6e28aaa3a05b09cd7d75c49dcfcb7978a4e63328bb4716dbd5d9be50",
       "startSegment": "5070d302fea9ca111c6581c2fd6aada7518df6a63d5a130b5daf64636ea37d7c",
       "endSegment": "5591c1fb61c4a96f6df6d795b57ff2701f64857e30333bf529e66d28f978b271",
-      "fiche": "71788612f6f20f9869823690f2f58c96698dd9b3669a30c7dbb5ea5f595aa1d0",
+      "fiche": "53dcb9fe7cc501406118a05012e1737102f9813f0023bf8134fc5ddfae3d26cc",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-vau-gaillard/P104": {
       "trace": "9846b658766b88c54b15218c35c2def79a1948bb3f075b89b11a425e274a0680",
       "startSegment": "c00df5ac7a523c5a9cff00bc51a4f730bcd12e4bc4e84ad48c110717d971e209",
       "endSegment": "37dbc9d54c0e8fea858beab82232d155610463ca8e408414d78c1c68a7abb987",
-      "fiche": "f91cbec7997dd6b21863c9cb8000bf2733d14a42e95952abe71baa2dd4d62568",
+      "fiche": "3d8bb08746500e3e4ca16e6de4dc80e7d489614c67f711b46cd6a9a0ac2a4668",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-vau-gaillard/P105": {
       "trace": "575ebc419cee49d3e74e4a7e5f54e3b8ffd70a0adde2f3b3c31dd681749fa0cd",
       "startSegment": "b5cc73d79629d2bd1defb7deb4eebf70148d808745e4d804329322f0b4cb6bff",
       "endSegment": "feca007c7e5dfed5afb2c781bbde63b377b290ba03a76b2fd3e19bb8de0535e1",
-      "fiche": "dadbd03f2168e5c23e88df9ad189db722b9671facf9284df1ce837bfaf369f34",
+      "fiche": "e82ecd00430658a9ee3593c4ec242b6ae68f488e2a27d6a2909486a2742c9385",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P14": {
       "trace": "78f0ce0dd2cfb9fa54e9b699682a170323b141014273501f02e57a6f2397b69c",
       "startSegment": "509ee9383e0feced07758b1aefad58f33d8ef79649d48f363be63193dacbaabf",
       "endSegment": "f5d27ff64adacfdfccd53a822601bc4c5e8a85323820eb4a12f07f4b1001ec86",
-      "fiche": "366e8793289d7fdc246586fe362aeb35335c2d9a5296c5d3932c97c7b9259a71",
+      "fiche": "8cc03fd8a7bbfb181443bba7cc1b65f7df97f602549e388b7f01430ecc597238",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     },
     "bruz-sud/P15": {
       "trace": "836a63e0e2a648da525a66371e358e9ffb52f719ae74f034b91377c7a967b63c",
       "startSegment": "5331e03e2be3fce0dd63df246dfebb7914c250960da7772970f6cce2414d7599",
       "endSegment": "000bc37e4984489c030e67eebff7c171b0f83998504527327156778023dd5555",
-      "fiche": "da491db919b588b208c0589e8fc2677470143b0eef1acd9ad93a19472656032f",
+      "fiche": "85d6290d6f05482fd502e34b25b2a1863307c1b112e7f5a99aef8abdf842e03c",
       "meetingPoint": "1e5cf341778155bd7660b2b36edcbee1e8ba775305ba2051050babe1db34008c",
-      "layout": "single"
+      "layout": "double"
     }
   },
   "zoneMaps": {
